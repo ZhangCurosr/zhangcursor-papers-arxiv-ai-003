@@ -4,5 +4,10 @@
  "title": "When-Is-a-Relation-Worth-Trusting-Manipulation-Costs-Exposur",
  "token": "sk-mBuyDYvkR...",
  "created_at": "2026-10-28 07:57:52",
- "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-10-28/c60fe9d6-a9a6-4a23-8e40-240b46840ea5.zip"
+ "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-10-28/c60fe9d6-a9a6-4a23-8e40-240b46840ea5.zip",
+ "summarized": {
+  "model": "agnes-2.5-flash",
+  "at": "2026-12-01 08:05:57",
+  "chunks": 5
+ }
 }
